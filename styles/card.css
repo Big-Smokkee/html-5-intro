@@ -1,0 +1,44 @@
+body{
+    max-width: 1170px;
+    background-color: bisque;
+    margin: 0 auto;
+}
+.card-section{
+    text-align: center;
+}
+/* .intro h2, .intro p{
+    text-align: center;
+} */
+.card{
+    width: 300px;
+    border: 3px solid bisque;
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.387);
+}
+.card:hover{
+    background-color: rgba(0, 255, 255, 0.525);
+}
+.card img{
+    width: 100%;
+    border-radius: 5px;
+}
+.card h3{
+    text-align: center;
+
+}
+.card p{
+    text-align: justify;
+}
+.card button{
+    padding: 10px 20px;
+    background-color: aqua;
+    border-radius: 5px;
+}
+.card-container{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+
+}
